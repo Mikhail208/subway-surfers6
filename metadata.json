@@ -1,0 +1,6 @@
+{
+  "name": "Рельсовый Рывок — 3D Раннер",
+  "description": "Динамичный 3D-раннер по железнодорожным путям с процедурными 3D-моделями, поездами, монетами, бонусами и погоней инспектора.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
